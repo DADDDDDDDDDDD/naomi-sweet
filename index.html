@@ -2772,7 +2772,10 @@ body.cart-open .back-top{bottom:calc(max(env(safe-area-inset-bottom,0px),var(--b
     modalProduct = i;
     modalOpener = opener || null;
     var img = document.getElementById("dialogImg");
-    img.src = "assets/product-" + String(i + 1).padStart(2, "0") + ".jpg";
+    var card = document.getElementById("product-" + i);
+    var cardImg = card ? card.querySelector("img") : null;
+    var cardSrc = cardImg ? cardImg.getAttribute("src") : null;
+    if (cardSrc) img.src = cardSrc;
     img.alt = PRODUCTS[i].name;
     document.getElementById("dialogCat").textContent = CATEGORY_LABELS[PRODUCT_CATS[i]];
     document.getElementById("dialogTitle").textContent = PRODUCTS[i].name;
