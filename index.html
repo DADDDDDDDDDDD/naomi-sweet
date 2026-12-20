@@ -3681,10 +3681,16 @@ body.cart-open .a11y-panel{max-height:min(560px,calc(100dvh - 140px))}
     budgetProposal.forEach(function(i){
       var li = document.createElement("li");
       li.className = "budget-item";
-      var img = document.createElement("img");
-      img.src = "assets/product-" + String(i + 1).padStart(2, "0") + ".jpg";
+      var card = document.getElementById("product-" + i) ||
+                 document.querySelectorAll(".product")[i];
+      var cardImg = card ? card.querySelector("img") : null;
+      var img = cardImg ? cardImg.cloneNode(false) : document.createElement("img");
       img.alt = "";
-      img.width = 656;
+      img.removeAttribute("width");
+      img.removeAttribute("height");
+      img.removeAttribute("id");
+      img.setAttribute("aria-hidden", "true");
+      img.decoding = "async";
       var name = document.createElement("b");
       name.textContent = PRODUCTS[i].name;
       var price = document.createElement("span");
