@@ -4293,6 +4293,65 @@ html:has(#menu.is-searching){overflow-anchor:none}
     }, 350);
   }
 
+  /* ----- live catalog from catalog.json (managed in /admin) -----
+     Synchronous same-origin fetch of a small file so the catalog is
+     applied before any init runs. Any failure keeps the embedded
+     catalog above, so the site never breaks. */
+  (function loadLiveCatalog(){
+    try {
+      var xhr = new XMLHttpRequest();
+      xhr.open("GET", "catalog.json", false);
+      xhr.send(null);
+      if (xhr.status < 200 || xhr.status >= 300) return;
+      var data = JSON.parse(xhr.responseText);
+      if (!data || !Array.isArray(data.products) || !data.products.length) return;
+      var labelToKey = {"עוגות וטארטים":"tarts", "עוגות בחושות":"baked", "מארזים ופינוקים":"boxes"};
+      var items = data.products.filter(function(p){
+        return p && p.active !== false && typeof p.name === "string" && p.name.trim() &&
+          isFinite(Number(p.price)) && Number(p.price) > 0 && labelToKey[p.category];
+      });
+      if (!items.length) return;
+      PRODUCTS.length = 0;
+      PRODUCT_CATS.length = 0;
+      PRODUCT_DESCS.length = 0;
+      var counts = {all: items.length, tarts: 0, baked: 0, boxes: 0};
+      var html = items.map(function(p, i){
+        var unit = (p.priceUnit && p.priceUnit !== "למוצר") ? p.priceUnit : "";
+        var prod = {name: p.name, price: Number(p.price)};
+        if (unit) prod.unit = unit;
+        PRODUCTS.push(prod);
+        PRODUCT_CATS.push(labelToKey[p.category]);
+        counts[labelToKey[p.category]]++;
+        var desc = (p.description || p.flavors || "").trim();
+        PRODUCT_DESCS.push(desc);
+        var img = "";
+        if (typeof p.image === "string" && /^#img-\d+$/.test(p.image)) {
+          img = '<img src="' + p.image + '" width="1000" height="750" alt="' + esc(p.name) + ' — תמונה להמחשה בלבד">';
+        } else if (typeof p.image === "string" && /^assets\/products\/[A-Za-z0-9._-]+$/.test(p.image)) {
+          img = '<img src="/' + p.image + '" width="1000" height="750" alt="' + esc(p.name) + ' — תמונה להמחשה בלבד">';
+        }
+        var priceText = (Number.isInteger(prod.price) ? prod.price : prod.price.toFixed(2)) + " ₪" +
+          (unit ? ' <small class="price-unit">' + esc(unit) + "</small>" : "");
+        return '<article class="product" aria-labelledby="product-name-' + i + '">' + img +
+          '<div class="product-body"><h3 id="product-name-' + i + '">' + esc(p.name) + "</h3>" +
+          (desc ? "<p>" + esc(desc) + "</p>" : "") +
+          '<div class="price"><span class="sr-only">מחיר: </span>' + priceText + "</div>" +
+          '<button type="button" data-product="' + i + '" aria-label="הוספת ' + esc(p.name) + ' להזמנה">הוספה להזמנה</button>' +
+          "</div></article>";
+      }).join("");
+      var catalogEl = document.querySelector(".catalog");
+      if (!catalogEl) return;
+      catalogEl.innerHTML = html;
+      document.querySelectorAll(".filter-chip[data-filter]").forEach(function(chip){
+        var key = chip.getAttribute("data-filter");
+        var span = chip.querySelector(".chip-count");
+        if (span && counts[key] != null) span.textContent = "(" + counts[key] + ")";
+      });
+      var resultsEl = document.getElementById("catalogResults");
+      if (resultsEl) resultsEl.textContent = "מוצגים כל " + items.length + " המוצרים";
+    } catch (e) { /* embedded catalog stays */ }
+  })();
+
   buildCatalogActions();
   initCatalogTools();
   initCartExtras();

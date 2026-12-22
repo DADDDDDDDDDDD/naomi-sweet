@@ -1,1 +1,1 @@
-{"rewrites": [{"source": "/assets/logo.jpg", "destination": "/api/og"}]}
+{"rewrites": [{"source": "/assets/logo.jpg", "destination": "/api/og"}, {"source": "/admin", "destination": "/admin.html"}]}

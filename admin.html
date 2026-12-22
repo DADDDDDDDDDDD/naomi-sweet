@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ee">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Naomi's Sweet · ניהול קטלוג</title>
+  <style>
+    :root{--ink:#322925;--muted:#867d76;--paper:#fbf9f6;--white:#fff;--line:#eee7e1;--rose:#bc7778;--rose-dark:#9d5d60;--rose-soft:#f7e9e7;--sage:#82967d;--sage-soft:#eaf0e7;--gold:#c49b55;--shadow:0 14px 40px rgba(64,45,34,.07);--radius:18px}
+    *{box-sizing:border-box}html{overflow-x:hidden}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,"Noto Sans Hebrew",sans-serif;overflow-x:hidden}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}
+    .shell{min-height:100vh;display:grid;grid-template-columns:248px minmax(0,1fr)}.sidebar{background:#382c28;color:#f9f2ec;padding:27px 18px;display:flex;flex-direction:column;gap:28px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;padding:3px 7px 20px;border-bottom:1px solid rgba(255,255,255,.12)}.brand-mark{width:42px;height:42px;border-radius:14px;background:#f4dfdb;display:grid;place-items:center;color:#9b5e60;font-size:22px;box-shadow:inset 0 0 0 1px rgba(155,94,96,.12)}.brand-name{font-weight:700;font-size:15px}.brand-sub{display:block;color:#cdbdb2;font-size:11px;margin-top:4px}.nav-label{font-size:10px;color:#b6a69b;letter-spacing:1px;padding:0 12px;margin-bottom:-16px}.nav{display:grid;gap:7px}.nav button{border:0;background:transparent;color:#e0d4cb;text-align:right;border-radius:12px;padding:12px 13px;display:flex;align-items:center;gap:11px;font-size:13px}.nav button:hover{background:rgba(255,255,255,.08)}.nav button.active{background:#f2dfda;color:#5a3937;font-weight:700}.nav-icon{width:18px;text-align:center;font-size:16px}.sidebar-bottom{margin-top:auto}.site-card{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.045);padding:14px;border-radius:14px}.site-card strong{font-size:12px;display:block;margin-bottom:6px}.site-card p{font-size:11px;color:#cdbdb2;line-height:1.6;margin:0}.site-card a{color:#f0c5bf;text-decoration:none;font-size:11px;display:inline-block;margin-top:10px}
+    .main{min-width:0;padding:27px clamp(18px,3vw,42px) 42px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:30px}.eyebrow{font-size:11px;color:var(--muted);margin-bottom:6px}.page-title{font-size:25px;margin:0}.top-actions{display:flex;align-items:center;gap:10px}.demo-pill{display:inline-flex;align-items:center;gap:7px;background:#f0ece6;color:#786f66;padding:9px 12px;border-radius:999px;font-size:11px;white-space:nowrap}.demo-pill i{width:7px;height:7px;border-radius:50%;background:#d09a58;display:inline-block}.icon-btn{width:38px;height:38px;border:1px solid var(--line);background:white;border-radius:12px;color:#6c625a}.avatar{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#eed8d3;color:#805357;font-weight:700;font-size:13px}
+    .intro{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:19px}.intro p{color:var(--muted);font-size:13px;margin:7px 0 0}.intro h2{font-size:18px;margin:0}.intro-side{font-size:11px;color:var(--muted);text-align:left}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:25px}.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:17px 19px;box-shadow:0 3px 12px rgba(45,34,25,.025)}.stat-top{display:flex;justify-content:space-between;align-items:center}.stat-label{font-size:12px;color:var(--muted)}.stat-icon{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;background:var(--rose-soft);color:var(--rose-dark);font-size:15px}.stat:nth-child(2) .stat-icon{background:var(--sage-soft);color:#60785c}.stat:nth-child(3) .stat-icon{background:#f7f0e2;color:#9f7a35}.stat-value{font-size:26px;font-weight:700;margin-top:13px}.stat-note{font-size:10px;color:#9b928b;margin-top:4px}
+    .panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 5px 18px rgba(45,34,25,.025);overflow:hidden}.panel-head{padding:19px 20px 16px;display:flex;justify-content:space-between;align-items:center;gap:15px;border-bottom:1px solid var(--line)}.panel-head h2{font-size:16px;margin:0}.panel-head p{font-size:11px;color:var(--muted);margin:5px 0 0}.panel-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.search{position:relative}.search input{width:min(220px,23vw);padding:10px 34px 10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:12px;outline:none}.search:before{content:'⌕';position:absolute;right:12px;top:6px;color:#9a9088;font-size:20px}.select{background:#fff;color:#665e57;border:1px solid var(--line);padding:10px 12px;border-radius:10px;font-size:12px;outline:none}.search input:focus,.select:focus,.field input:focus,.field textarea:focus,.field select:focus{border-color:#d8aaa6;box-shadow:0 0 0 3px rgba(188,119,120,.12)}.primary{border:0;background:var(--rose);color:white;border-radius:10px;padding:10px 14px;font-size:12px;font-weight:700;box-shadow:0 4px 10px rgba(188,119,120,.18);transition:.18s}.primary:hover{background:var(--rose-dark);transform:translateY(-1px)}.primary:disabled{opacity:.5;cursor:not-allowed}.plus{font-size:17px;line-height:10px;margin-left:5px;vertical-align:-1px}.secondary{background:white;color:#71675f;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:11px}.secondary:hover,.small-btn:hover{border-color:#d9b0aa;color:var(--rose-dark)}.danger{color:#a84c4e;border-color:#efd8d8}.tool-btn{white-space:nowrap}
+    .table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:850px}thead th{text-align:right;font-size:10px;color:#948b84;font-weight:600;background:#fdfcfb;padding:12px 15px;border-bottom:1px solid var(--line);white-space:nowrap}tbody td{padding:12px 15px;border-bottom:1px solid #f3efeb;font-size:12px}tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#fffdfb}.product-cell{display:flex;align-items:center;gap:10px;min-width:190px}.product-thumb{width:42px;height:42px;border-radius:12px;background:#f7e9e5;display:grid;place-items:center;font-size:19px;flex:none;overflow:hidden}.product-thumb.c2{background:#f4efe0}.product-thumb.c3{background:#ecefe7}.product-thumb.c4{background:#efe8f2}.product-thumb img{width:100%;height:100%;object-fit:cover}.product-name{font-weight:700;color:#403631;font-size:12px}.product-desc{font-size:10px;color:#a0968e;margin-top:4px;white-space:nowrap;max-width:240px;overflow:hidden;text-overflow:ellipsis}.category{font-size:10px;color:#82776f;background:#f6f3ef;padding:6px 9px;border-radius:999px;white-space:nowrap}.price{font-weight:700;white-space:nowrap}.status{border:0;border-radius:999px;padding:6px 9px;font-size:10px;background:var(--sage-soft);color:#55734f;white-space:nowrap}.status.off{background:#f2efec;color:#8d837b}.row-actions{display:flex;gap:5px;align-items:center}.small-btn{border:1px solid var(--line);background:#fff;color:#756b63;border-radius:8px;padding:7px 8px;font-size:10px;white-space:nowrap}.move-actions{display:flex;gap:4px}.move-actions button{width:27px;height:27px;padding:0;font-size:14px}.small-btn:disabled{opacity:.35;cursor:not-allowed}.empty{display:none;text-align:center;padding:35px;color:var(--muted);font-size:13px}.footnote{display:flex;align-items:center;gap:8px;padding:14px 20px;background:#fcfaf7;border-top:1px solid var(--line);font-size:10px;color:#91877e}.footnote span{color:#bc7778;font-size:14px}.backup-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 20px;border-top:1px solid var(--line);background:#fff}.backup-copy{font-size:10px;color:#8f857d;line-height:1.5}.backup-actions{display:flex;gap:7px;flex-wrap:wrap}
+    .mobile-products{display:none}.mobile-card{border:1px solid var(--line);border-radius:16px;background:white;padding:13px;margin:10px 12px;box-shadow:0 3px 10px rgba(45,34,25,.025)}.mobile-card-top{display:flex;gap:11px;align-items:flex-start}.mobile-thumb{width:66px;height:66px;border-radius:14px;background:#f7e9e5;display:grid;place-items:center;overflow:hidden;flex:none;font-size:25px}.mobile-thumb img{width:100%;height:100%;object-fit:cover}.mobile-info{min-width:0;flex:1}.mobile-name{font-weight:700;font-size:13px;line-height:1.4}.mobile-desc{color:#988e86;font-size:10px;line-height:1.5;margin-top:4px}.mobile-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.mobile-price{font-size:15px;font-weight:700}.mobile-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #f2ece7;margin-top:11px;padding-top:10px}.mobile-actions{display:flex;gap:5px;flex-wrap:wrap}.mobile-actions .small-btn{padding:8px 9px}.mobile-order{display:flex;gap:4px}.mobile-order .small-btn{width:34px;height:32px;padding:0;font-size:15px}
+    .overlay{position:fixed;inset:0;background:rgba(37,29,26,.48);display:none;align-items:center;justify-content:center;padding:14px;z-index:10}.overlay.show{display:flex}.modal{width:min(930px,100%);background:white;border-radius:20px;box-shadow:0 25px 75px rgba(30,20,16,.2);max-height:calc(100vh - 28px);overflow:auto}.modal-head{padding:18px 22px 15px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-start;position:sticky;top:0;background:white;z-index:2}.modal-head h3{font-size:17px;margin:0}.modal-head p{margin:5px 0 0;color:var(--muted);font-size:11px}.close{border:0;background:#f7f4f1;color:#746961;border-radius:9px;width:32px;height:32px;font-size:18px}.form-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:18px;padding:18px 22px 22px}.form{display:grid;gap:12px;align-content:start}.field label{display:block;font-size:11px;font-weight:700;margin-bottom:6px;color:#5b514a}.field input,.field textarea,.field select{width:100%;border:1px solid #e8e1db;border-radius:10px;padding:10px 11px;color:#382f2b;background:#fff;outline:0;font-size:12px}.field textarea{min-height:64px;resize:vertical}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.checkline{display:flex;align-items:flex-start;gap:8px;font-size:11px;color:#655b54;line-height:1.5}.checkline input{accent-color:var(--rose);margin-top:1px}.dietary-note{display:flex;flex-direction:column;justify-content:center;background:#faf7f3;border:1px solid var(--line);border-radius:10px;padding:10px 11px;font-size:11px;line-height:1.5;color:#655b54}.dietary-title{font-weight:700;color:#5b514a;margin-bottom:3px}.form-help{font-size:10px;color:#9a9088;margin-top:4px;line-height:1.5}.image-field{border:1px dashed #decac4;border-radius:12px;padding:12px;background:#fdfaf8}.image-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.image-preview{width:72px;height:72px;border-radius:12px;background:#f5eee8;display:grid;place-items:center;overflow:hidden;font-size:24px;color:#aa7774;flex:none}.image-preview img{width:100%;height:100%;object-fit:cover}.image-input{font-size:10px;max-width:100%}.size-warning{display:none;margin-top:8px;color:#9b7130;background:#fbf5e8;padding:8px 10px;border-radius:9px;font-size:10px;line-height:1.5}.size-warning.show{display:block}.modal-actions{display:flex;justify-content:flex-start;gap:8px;margin-top:4px;flex-wrap:wrap}
+    .preview-wrap{background:#faf7f3;border:1px solid #eee6df;border-radius:16px;padding:14px;align-self:start;position:sticky;top:70px}.preview-label{font-size:10px;color:#867d76;margin:0 0 10px}.customer-card{background:white;border:1px solid #eee7e1;border-radius:14px;overflow:hidden;box-shadow:0 5px 16px rgba(51,38,29,.06)}.customer-photo{height:170px;background:linear-gradient(135deg,#f4e6e0,#f7f1e8);display:grid;place-items:center;color:#a88079;font-size:40px;overflow:hidden}.customer-photo img{width:100%;height:100%;object-fit:cover}.customer-copy{padding:14px}.customer-category{font-size:9px;color:#9a7972}.customer-title{font-size:15px;line-height:1.4;margin:5px 0 4px}.customer-desc{font-size:10px;color:#92877f;line-height:1.5;min-height:15px}.customer-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}.customer-chip{background:#f7f3ef;color:#71655d;border-radius:99px;padding:5px 7px;font-size:9px}.customer-price-row{border-top:1px solid #f0ebe7;margin-top:12px;padding-top:11px;display:flex;align-items:end;justify-content:space-between;gap:8px}.customer-price{font-weight:700;font-size:17px}.customer-price small{font-weight:400;font-size:9px;color:#948981}.customer-min{font-size:9px;color:#91877f}.preview-add{margin-top:11px;background:#bd7b7b;color:white;border-radius:9px;text-align:center;padding:9px;font-size:10px}.preview-caption{font-size:9px;color:#aaa098;text-align:center;margin:9px 0 0}
+    .toast{position:fixed;left:20px;bottom:20px;background:#382c28;color:white;border-radius:12px;padding:12px 16px;font-size:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);pointer-events:none;transition:.22s;z-index:30;max-width:min(420px,calc(100vw - 40px))}.toast.show{opacity:1;transform:translateY(0)}.login-overlay{position:fixed;inset:0;z-index:50;background:radial-gradient(ellipse at 25% 18%,#f7e5e0,transparent 38%),#f7f3ee;display:flex;align-items:center;justify-content:center;padding:20px}.login-card{width:min(420px,100%);background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.8);box-shadow:0 24px 80px rgba(78,51,42,.13);border-radius:24px;padding:34px}.login-logo{width:54px;height:54px;border-radius:18px;background:#f5e1dd;color:#9a5c5f;display:grid;place-items:center;font-size:27px;margin-bottom:19px}.login-kicker{font-size:11px;color:var(--rose-dark);font-weight:700}.login-card h1{font-size:25px;margin:7px 0}.login-card>p{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 22px}.login-card .field{margin-bottom:14px}.login-card .primary{width:100%;padding:12px}.login-hint{background:#faf5ef;border:1px solid #f0e7dd;border-radius:11px;padding:10px 12px;color:#786c62;font-size:10px;line-height:1.6;margin-top:14px}.login-hint strong{color:#55483f}.login-error{font-size:11px;color:#ad4f50;min-height:17px;margin:-5px 0 8px}.security-note{margin-top:18px;padding-top:14px;border-top:1px solid #f0eae5;color:#9a918a;font-size:10px;line-height:1.55}.hidden{display:none!important}
+    @media(max-width:1050px){.panel-head{align-items:flex-start;flex-direction:column}.panel-controls{width:100%}.search{flex:1}.search input{width:100%}}
+    @media(max-width:900px){.shell{grid-template-columns:205px minmax(0,1fr)}.sidebar{padding:22px 13px}.main{padding:22px 18px 35px}.stats{gap:10px}.stat{padding:15px}.form-layout{grid-template-columns:minmax(0,1fr) 280px}.preview-wrap{top:60px}}
+    @media(max-width:680px){.shell{display:block}.sidebar{position:relative;height:auto;padding:11px 13px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:8px}.brand{padding:0;border:0;gap:8px}.brand-mark{width:36px;height:36px;border-radius:12px}.brand-name{font-size:12px}.brand-sub,.nav-label,.sidebar-bottom{display:none}.nav{display:flex;gap:3px}.nav button{padding:9px 10px;font-size:10px;gap:4px}.nav-icon{display:none}.main{padding:19px 12px 28px}.topbar{margin-bottom:21px}.page-title{font-size:20px}.top-actions{gap:6px}.demo-pill{font-size:0;padding:9px}.demo-pill i{margin:0}.avatar,.icon-btn{width:34px;height:34px}.intro{align-items:flex-start;flex-direction:column}.intro-side{text-align:right}.stats{grid-template-columns:1fr 1fr;gap:8px}.stat{padding:13px}.stat:last-child{grid-column:span 2}.stat-value{font-size:22px}.panel-head{padding:15px 13px}.panel-controls{display:grid;grid-template-columns:1fr 1fr;gap:7px}.search{grid-column:1/-1;min-width:0}.search input{width:100%}.panel-controls .primary{grid-column:1/-1}.panel-controls .tool-btn{font-size:10px;padding:9px 6px}.table-wrap{display:none}.mobile-products{display:block;padding:1px 0 5px}.backup-row{align-items:flex-start;flex-direction:column;padding:12px 13px}.backup-actions{width:100%}.backup-actions button{flex:1}.footnote{padding:12px 13px;font-size:9px}.form-layout{display:flex;flex-direction:column;padding:14px}.preview-wrap{position:static;order:-1}.customer-photo{height:150px}.modal{max-height:calc(100vh - 20px)}.modal-head{padding:15px 16px 13px}.field-row{grid-template-columns:1fr 1fr}.login-card{padding:26px 22px}}
+    @media(max-width:390px){.brand-name{font-size:11px}.nav button{padding:8px 7px;font-size:9px}.mobile-actions .small-btn{padding:7px 6px;font-size:9px}.mobile-card{margin:9px 8px;padding:11px}.field-row{grid-template-columns:1fr}.panel-controls .tool-btn{font-size:9px}}
+    .mobile-products{display:none!important}@media(max-width:680px){.mobile-products{display:block!important}.mobile-actions .small-btn,.mobile-order .small-btn,.mobile-bottom .status{min-height:44px}.mobile-bottom{flex-wrap:wrap}.mobile-products:empty::after{content:'לא נמצאו מוצרים מתאימים לחיפוש.';display:block;padding:24px 15px;text-align:center;color:var(--muted);font-size:12px}}
+  </style>
+</head>
+<body>
+  <div class="login-overlay" id="loginOverlay" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="login-card"><div class="login-logo" aria-hidden="true">✿</div><div class="login-kicker">Naomi's Sweet · ניהול</div><h1 id="loginTitle">כניסה לניהול</h1><p>הכניסה עם הקוד האישי שלך בלבד.</p>
+      <form id="loginForm"><div class="field"><label for="loginCode">קוד כניסה</label><input id="loginCode" type="password" inputmode="text" autocomplete="one-time-code" autocapitalize="off" spellcheck="false" required></div><div class="login-error" id="loginError" role="alert"></div><button class="primary" id="loginButton" type="submit">כניסה</button></form>
+      <div class="security-note">הקוד נבדק בשרת. לא לשתף אותו עם אף אחד.</div>
+    </div>
+  </div>
+  <div class="shell" id="app" inert>
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark" aria-hidden="true">✿</div><div><div class="brand-name">Naomi's Sweet</div><span class="brand-sub">פאנל ניהול · הקינוחים של נעמי</span></div></div>
+      <div class="nav-label">ניהול החנות</div>
+      <nav class="nav" aria-label="ניווט ראשי"><button type="button" class="active" id="navProducts"><span class="nav-icon">▦</span> מוצרים ומחירים</button><button type="button" id="navOverview"><span class="nav-icon">◷</span> סקירה כללית</button></nav>
+      <div class="sidebar-bottom"><div class="site-card"><strong>מחובר לאתר החי</strong><p>אחרי שמירה, האתר מתעדכן תוך כדקה.</p></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">Naomi's Sweet <span aria-hidden="true">/</span> ניהול</div><h1 class="page-title">ניהול מוצרים</h1></div><div class="top-actions"><span class="demo-pill"><i></i> מחובר לאתר</span><span id="saveStatus" role="status" aria-live="polite" style="font-size:12px;color:var(--muted)">הכול שמור</span><button class="primary" id="saveBtn" type="button" disabled>שמירה לאתר</button><button class="secondary" id="logoutBtn" type="button">יציאה</button><div class="avatar" aria-label="משתמשת נעמי">נ</div></div></header>
+      <section id="overviewBlock"><div class="intro"><div><h2>הקטלוג שלך, במקום אחד</h2><p>ערכי מוצרים, מחירים וזמינות, ולחצי שמירה לאתר.</p></div><div class="intro-side">טוען קטלוג...</div></div>
+        <div class="stats" aria-label="סיכום הקטלוג"><article class="stat"><div class="stat-top"><span class="stat-label">מוצרים בקטלוג</span><span class="stat-icon">▦</span></div><div class="stat-value" id="statTotal">—</div><div class="stat-note">כולל מוצרים לא זמינים</div></article><article class="stat"><div class="stat-top"><span class="stat-label">מוצרים זמינים</span><span class="stat-icon">✓</span></div><div class="stat-value" id="statActive">—</div><div class="stat-note">מוצגים ללקוחות באתר</div></article><article class="stat"><div class="stat-top"><span class="stat-label">מחיר ממוצע</span><span class="stat-icon">₪</span></div><div class="stat-value" id="statAverage">—</div><div class="stat-note">מחיר ממוצע למוצר זמין</div></article></div>
+      </section>
+      <section class="panel" id="productsPanel" aria-labelledby="productsHeading">
+        <div class="panel-head"><div><h2 id="productsHeading">מוצרים ומחירים</h2><p>שלוש קטגוריות · שיוך המוצרים המקוריים אומת מול הקטלוג</p></div><div class="panel-controls"><label class="search"><span class="hidden">חיפוש מוצר</span><input type="search" id="searchInput" placeholder="חיפוש מוצר..." aria-label="חיפוש מוצר"></label><select class="select" id="categoryFilter" aria-label="סינון לפי קטגוריה"><option value="all">כל הקטגוריות</option></select><button class="primary" type="button" id="addBtn"><span class="plus">＋</span> מוצר חדש</button><button class="secondary tool-btn" type="button" id="exportBtn">ייצוא גיבוי</button><button class="secondary tool-btn" type="button" id="importBtn">ייבוא קובץ</button><button class="secondary tool-btn danger" type="button" id="resetBtn">טעינה מחדש</button><input class="hidden" type="file" id="importFile" accept=".json,application/json"></div></div>
+        <div class="table-wrap"><table><thead><tr><th>שם המוצר</th><th>קטגוריה</th><th>מחיר</th><th>זמינות</th><th>סדר</th><th>פעולות</th></tr></thead><tbody id="productRows"></tbody></table><div class="empty" id="emptyState">לא נמצאו מוצרים מתאימים לחיפוש.</div></div>
+        <div class="mobile-products" id="mobileProducts"></div>
+        <div class="footnote"><span>ⓘ</span> כל המוצרים חלביים; ניתן לבקש פרווה בהתאמה אישית. זה קבוע ואי אפשר לשנות.</div>
+      </section>
+    </main>
+  </div>
+  <div class="overlay" id="editOverlay" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+    <div class="modal"><div class="modal-head"><div><h3 id="formTitle">עריכת מוצר</h3><p>אחרי שמירת המוצר, לחצי שמירה לאתר כדי לפרסם.</p></div><button class="close" type="button" id="closeModal" aria-label="סגירה">×</button></div>
+      <div class="form-layout">
+        <form class="form" id="productForm">
+          <input type="hidden" id="productId">
+          <div class="field"><label for="productName">שם המוצר</label><input id="productName" required maxlength="80" autocomplete="off"></div>
+          <div class="field"><label for="productDescription">תיאור קצר</label><textarea id="productDescription" maxlength="180" placeholder="לדוגמה: עם ריבת תות ביתית"></textarea></div>
+          <div class="field-row"><div class="field"><label for="productPrice">מחיר (₪)</label><input id="productPrice" type="number" min="0.01" max="99999" step="0.01" required inputmode="decimal"></div><div class="field"><label for="productCategory">קטגוריה</label><select id="productCategory"></select></div></div>
+          <div class="field-row"><div class="field"><label for="productFlavors">אפשרויות או טעמים</label><textarea id="productFlavors" maxlength="240" placeholder="לדוגמה: פיסטוק, שוקולד, לימון"></textarea></div><div class="field"><label for="productPriceUnit">יחידת מחיר</label><select id="productPriceUnit"><option value="למוצר">למוצר</option><option value="ליחידה">ליחידה</option><option value="למארז">למארז</option></select></div></div>
+          <div class="field-row"><div class="field"><label for="productMinOrder">מינימום להזמנה</label><input id="productMinOrder" type="number" min="1" max="9999" step="1" value="1" inputmode="numeric"></div><div class="field dietary-note" role="note"><span class="dietary-title">מאפיין קבוע</span><span>כל המוצרים חלביים; ניתן לבקש פרווה בהתאמה אישית.</span></div></div>
+          <div class="image-field"><div class="field"><label for="productImageFile">תמונת מוצר</label><div class="image-tools"><div class="image-preview" id="imagePreview">🍰</div><div><input class="image-input" type="file" id="productImageFile" accept="image/*"><div class="form-help">תמונות גדולות יוקטנו לפני ההעלאה.</div><button class="secondary danger" type="button" id="removeImageBtn" style="margin-top:7px;padding:6px 9px">הסרת תמונה</button></div></div><div class="size-warning" id="imageWarning"></div></div></div>
+          <label class="checkline"><input type="checkbox" id="productActive" checked> המוצר זמין בקטלוג</label>
+          <div class="modal-actions"><button class="primary" type="submit">שמירת מוצר</button><button class="secondary" type="button" id="cancelModal">ביטול</button></div>
+        </form>
+        <aside class="preview-wrap"><p class="preview-label">תצוגה מקדימה · כרטיס לקוחה</p><div id="customerPreview"></div><p class="preview-caption">ככה הלקוחה תראה את המוצר באתר.</p></aside>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+(()=>{
+  const CATEGORIES=['עוגות וטארטים','עוגות בחושות','מארזים ופינוקים'];
+  const $=id=>document.getElementById(id);
+  let products=[], catalogSha=null, dirty=false, editingImage='', editingImageData='', toastTimer=null;
+  const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const money=n=>'₪'+Number(n).toLocaleString('he-IL',{minimumFractionDigits:Number.isInteger(Number(n))?0:2,maximumFractionDigits:2});
+  function notify(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),4200);}
+  function token(){return sessionStorage.getItem('naomiAdminToken')||'';}
+  async function api(path,opts={}){
+    const headers={'Content-Type':'application/json',...(opts.headers||{})};
+    if(token())headers.Authorization='Bearer '+token();
+    let r;
+    try{r=await fetch(path,{...opts,headers});}
+    catch(e){throw new Error('אין חיבור לשרת. בדקי את האינטרנט ונסי שוב.');}
+    let data={};try{data=await r.json();}catch(e){}
+    if(r.status===401&&!path.includes('login')){showLogin('הכניסה פגה. היכנסי שוב עם הקוד.');}
+    if(!r.ok)throw new Error(data.error||'משהו השתבש. נסי שוב.');
+    return data;
+  }
+  function setDirty(v){
+    dirty=v;
+    $('saveBtn').disabled=!v;
+    $('saveStatus').textContent=v?'יש שינויים שלא נשמרו':'הכול שמור';
+  }
+  function showLogin(msg){
+    sessionStorage.removeItem('naomiAdminToken');
+    $('loginOverlay').classList.remove('hidden');
+    $('app').setAttribute('inert','');
+    if(msg)$('loginError').textContent=msg;
+    setTimeout(()=>$('loginCode').focus(),50);
+  }
+  function hideLogin(){
+    $('loginOverlay').classList.add('hidden');
+    $('app').removeAttribute('inert');
+    $('loginError').textContent='';
+  }
+  async function loadCatalog(){
+    const data=await api('/api/admin?action=catalog');
+    products=(data.catalog&&data.catalog.products)||[];
+    catalogSha=data.sha||null;
+    setDirty(false);
+    render();
+  }
+  $('loginForm').addEventListener('submit',async e=>{
+    e.preventDefault();
+    $('loginButton').disabled=true;$('loginError').textContent='';
+    try{
+      const data=await api('/api/admin',{method:'POST',body:JSON.stringify({action:'login',code:$('loginCode').value})});
+      sessionStorage.setItem('naomiAdminToken',data.token);
+      $('loginCode').value='';
+      hideLogin();
+      await loadCatalog();
+      notify('ברוכה הבאה, נעמי');
+    }catch(err){$('loginError').textContent=err.message;}
+    finally{$('loginButton').disabled=false;}
+  });
+  $('logoutBtn').addEventListener('click',()=>{
+    if(dirty&&!confirm('יש שינויים שלא נשמרו. לצאת בלי לשמור?'))return;
+    showLogin('');
+  });
+  $('saveBtn').addEventListener('click',async()=>{
+    $('saveBtn').disabled=true;$('saveStatus').textContent='שומר...';
+    try{
+      const catalog={version:1,categories:CATEGORIES.slice(),products:products.map(({imageData,...p})=>p)};
+      const data=await api('/api/admin',{method:'PUT',body:JSON.stringify({catalog,sha:catalogSha})});
+      catalogSha=data.sha||catalogSha;
+      setDirty(false);
+      notify('נשמר! האתר יתעדכן תוך כדקה.');
+      $('saveStatus').textContent='נשמר, האתר יתעדכן תוך כדקה';
+    }catch(err){
+      $('saveStatus').textContent='השמירה נכשלה';
+      notify(err.message);
+      $('saveBtn').disabled=false;
+    }
+  });
+  window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+
+  const catSel=$('categoryFilter'),formCat=$('productCategory');
+  CATEGORIES.forEach(c=>{
+    const o=document.createElement('option');o.value=c;o.textContent=c;catSel.appendChild(o);
+    const o2=document.createElement('option');o2.value=c;o2.textContent=c;formCat.appendChild(o2);
+  });
+  function visible(){
+    const q=$('searchInput').value.trim().toLowerCase(),cat=catSel.value;
+    return products.map((p,i)=>({p,i})).filter(({p})=>
+      (!q||(p.name+' '+(p.description||'')+' '+p.category+' '+(p.flavors||'')).toLowerCase().includes(q))&&
+      (cat==='all'||p.category===cat));
+  }
+  function imgSrc(p){return p.imageData||(p.image&&!p.image.startsWith('#img-')?'/'+p.image:'');}
+  function imageMarkup(p,cls){
+    const src=imgSrc(p);
+    return src?`<img class="${cls||'thumb'}" src="${esc(src)}" alt="">`:`<div class="${cls||'thumb'} thumb-empty" aria-hidden="true">🍰</div>`;
+  }
+  function render(){
+    const list=visible(),first=list.length?list[0].i:-1,last=list.length?list[list.length-1].i:-1;
+    $('productRows').innerHTML=list.map(({p,i})=>`<tr>
+      <td><div class="product-cell">${imageMarkup(p)}<div><div class="product-name">${esc(p.name)}</div><div class="product-desc">${esc(p.description||p.flavors||'')}</div></div></div></td>
+      <td><span class="category">${esc(p.category)}</span></td>
+      <td class="price">${money(p.price)} <span class="price-unit">${esc(p.priceUnit||'למוצר')}</span></td>
+      <td><button class="status ${p.active?'':'off'}" data-toggle="${esc(p.id)}" type="button" aria-label="${p.active?'הפוך ללא זמין':'הפוך לזמין'}: ${esc(p.name)}">${p.active?'● זמין':'○ לא זמין'}</button></td>
+      <td><div class="move-actions"><button class="small-btn" type="button" data-move="${esc(p.id)}" data-dir="up" aria-label="הזז למעלה: ${esc(p.name)}" ${i===first?'disabled':''}>↑</button><button class="small-btn" type="button" data-move="${esc(p.id)}" data-dir="down" aria-label="הזז למטה: ${esc(p.name)}" ${i===last?'disabled':''}>↓</button></div></td>
+      <td><div class="row-actions"><button class="small-btn" type="button" data-edit="${esc(p.id)}">עריכה</button><button class="small-btn" type="button" data-duplicate="${esc(p.id)}">שכפול</button><button class="small-btn danger" type="button" data-delete="${esc(p.id)}">מחיקה</button></div></td></tr>`).join('');
+    $('mobileProducts').innerHTML=list.map(({p,i})=>`<article class="mobile-card">
+      <div class="mobile-card-top">${imageMarkup(p,'mobile-thumb')}<div class="mobile-info"><div class="mobile-name">${esc(p.name)}</div><div class="mobile-desc">${esc(p.description||p.flavors||'')}</div><div class="mobile-meta"><span class="category">${esc(p.category)}</span><span class="mobile-price">${money(p.price)} <small>${esc(p.priceUnit||'למוצר')}</small></span></div></div></div>
+      <div class="mobile-bottom"><button class="status ${p.active?'':'off'}" data-toggle="${esc(p.id)}" type="button">${p.active?'● זמין':'○ לא זמין'}</button>
+      <div class="mobile-actions"><button class="small-btn" data-edit="${esc(p.id)}" type="button">עריכה</button><button class="small-btn" data-duplicate="${esc(p.id)}" type="button">שכפול</button><button class="small-btn danger" data-delete="${esc(p.id)}" type="button">מחיקה</button></div>
+      <div class="mobile-order"><button class="small-btn" type="button" data-move="${esc(p.id)}" data-dir="up" aria-label="הזז למעלה" ${i===first?'disabled':''}>↑</button><button class="small-btn" type="button" data-move="${esc(p.id)}" data-dir="down" aria-label="הזז למטה" ${i===last?'disabled':''}>↓</button></div></div></article>`).join('');
+    $('emptyState').style.display=list.length?'none':'block';
+    const active=products.filter(p=>p.active);
+    $('statTotal').textContent=products.length;
+    $('statActive').textContent=active.length;
+    $('statAverage').textContent=active.length?money(active.reduce((s,p)=>s+Number(p.price),0)/active.length):'—';
+    document.querySelector('.intro-side').textContent=products.length+' מוצרים · מחובר לאתר';
+  }
+  $('searchInput').addEventListener('input',render);
+  catSel.addEventListener('change',render);
+  $('navProducts').addEventListener('click',()=>$('productsPanel').scrollIntoView({behavior:'smooth'}));
+  $('navOverview').addEventListener('click',()=>$('overviewBlock').scrollIntoView({behavior:'smooth'}));
+
+  function preview(){
+    const p={name:$('productName').value||'שם המוצר',description:$('productDescription').value,flavors:$('productFlavors').value,
+      price:Number($('productPrice').value)||0,priceUnit:$('productPriceUnit').value,category:formCat.value,
+      image:editingImage,imageData:editingImageData,active:$('productActive').checked};
+    const src=imgSrc(p);
+    $('customerPreview').innerHTML=`<div class="customer-card">${src?`<img src="${esc(src)}" alt="">`:'<div class="customer-empty">🍰</div>'}
+      <div class="customer-body"><div class="customer-name">${esc(p.name)}</div>
+      <div class="customer-desc">${esc(p.description||p.flavors||'')}</div>
+      <div class="customer-chips"><span class="customer-chip">${esc(p.category)}</span><span class="customer-chip">חלבי</span>${p.active?'':'<span class="customer-chip">לא זמין</span>'}</div>
+      <div class="customer-price">${money(p.price)} <small>${esc(p.priceUnit)}</small></div></div></div>`;
+    $('imagePreview').innerHTML=src?`<img src="${esc(src)}" alt="">`:'🍰';
+  }
+  function openForm(p){
+    $('formTitle').textContent=p?'עריכת מוצר':'מוצר חדש';
+    $('productId').value=p?p.id:'';
+    $('productName').value=p?p.name:'';
+    $('productDescription').value=p?(p.description||''):'';
+    $('productPrice').value=p?p.price:'';
+    formCat.value=p?p.category:CATEGORIES[0];
+    $('productFlavors').value=p?(p.flavors||''):'';
+    $('productPriceUnit').value=p?(p.priceUnit||'למוצר'):'למוצר';
+    $('productMinOrder').value=p?(p.minOrder||1):1;
+    $('productActive').checked=p?p.active!==false:true;
+    editingImage=p?(p.image||''):'';
+    editingImageData=p?(p.imageData||''):'';
+    $('productImageFile').value='';$('imageWarning').textContent='';
+    preview();
+    $('editOverlay').classList.add('show');
+    setTimeout(()=>$('productName').focus(),50);
+  }
+  function closeForm(){$('editOverlay').classList.remove('show');}
+  $('addBtn').addEventListener('click',()=>openForm(null));
+  $('closeModal').addEventListener('click',closeForm);
+  $('cancelModal').addEventListener('click',closeForm);
+  $('editOverlay').addEventListener('click',e=>{if(e.target===$('editOverlay'))closeForm();});
+  ['productName','productDescription','productPrice','productFlavors','productPriceUnit','productCategory','productActive']
+    .forEach(id=>$(id).addEventListener('input',preview));
+
+  function compressImage(file){
+    return new Promise((resolve,reject)=>{
+      const img=new Image(),reader=new FileReader();
+      reader.onerror=()=>reject(new Error('קריאת התמונה נכשלה'));
+      reader.onload=()=>{img.onload=()=>{
+        const max=1000,scale=Math.min(1,max/Math.max(img.width,img.height));
+        const canvas=document.createElement('canvas');
+        canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);
+        canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
+        resolve(canvas.toDataURL('image/jpeg',0.85));
+      };img.onerror=()=>reject(new Error('קובץ התמונה לא תקין'));img.src=reader.result;};
+      reader.readAsDataURL(file);
+    });
+  }
+  $('productImageFile').addEventListener('change',async e=>{
+    const file=e.target.files&&e.target.files[0];if(!file)return;
+    if(!file.type.startsWith('image/')){$('imageWarning').textContent='אפשר להעלות רק קובץ תמונה.';return;}
+    $('imageWarning').textContent='מעלה תמונה...';
+    try{
+      const dataUrl=await compressImage(file);
+      const data=await api('/api/admin',{method:'POST',body:JSON.stringify({action:'image',filename:file.name,dataUrl})});
+      editingImage=data.path;editingImageData=dataUrl;
+      $('imageWarning').textContent='התמונה עלתה. לחצי שמירת מוצר ואז שמירה לאתר.';
+      preview();
+    }catch(err){$('imageWarning').textContent=err.message;}
+  });
+  $('removeImageBtn').addEventListener('click',()=>{editingImage='';editingImageData='';$('productImageFile').value='';preview();});
+
+  $('productForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const price=Number($('productPrice').value),min=Number($('productMinOrder').value);
+    if(!Number.isFinite(price)||price<=0){notify('המחיר חייב להיות גדול מאפס.');return;}
+    if(!Number.isInteger(min)||min<1){notify('מינימום ההזמנה לא תקין.');return;}
+    const id=$('productId').value||('p'+Date.now());
+    const data={id,name:$('productName').value.trim(),description:$('productDescription').value.trim(),
+      price:Math.round(price*100)/100,category:formCat.value,flavors:$('productFlavors').value.trim(),
+      priceUnit:$('productPriceUnit').value,minOrder:min,active:$('productActive').checked,
+      image:editingImage,imageData:editingImageData};
+    const idx=products.findIndex(p=>p.id===id);
+    if(idx>=0)products[idx]={...products[idx],...data};else products.push(data);
+    closeForm();setDirty(true);render();
+    notify('המוצר עודכן. לחצי "שמירה לאתר" כדי לפרסם.');
+  });
+
+  document.addEventListener('click',e=>{
+    const edit=e.target.closest('[data-edit]'),toggle=e.target.closest('[data-toggle]'),
+      dup=e.target.closest('[data-duplicate]'),del=e.target.closest('[data-delete]'),move=e.target.closest('[data-move]');
+    if(edit){const p=products.find(x=>x.id===edit.dataset.edit);if(p)openForm(p);}
+    if(toggle){const p=products.find(x=>x.id===toggle.dataset.toggle);if(p){p.active=!p.active;setDirty(true);render();notify(p.active?'המוצר סומן כזמין. לחצי שמירה לאתר.':'המוצר סומן כלא זמין. לחצי שמירה לאתר.');}}
+    if(dup){const o=products.find(x=>x.id===dup.dataset.duplicate);if(o){const copy={...o,id:'p'+Date.now(),name:o.name+' (עותק)',active:false};products.splice(products.indexOf(o)+1,0,copy);setDirty(true);render();notify('נוצר עותק לא זמין.');}}
+    if(del){const p=products.find(x=>x.id===del.dataset.delete);if(p&&confirm('למחוק את ״'+p.name+'״ מהקטלוג?')){products=products.filter(x=>x.id!==p.id);setDirty(true);render();notify('המוצר נמחק. לחצי שמירה לאתר.');}}
+    if(move){
+      const idx=products.findIndex(x=>x.id===move.dataset.move);
+      const vis=visible().map(x=>x.i),at=vis.indexOf(idx),target=vis[at+(move.dataset.dir==='up'?-1:1)];
+      if(idx>=0&&target!==undefined){[products[idx],products[target]]=[products[target],products[idx]];setDirty(true);render();}
+    }
+  });
+
+  $('exportBtn').addEventListener('click',()=>{
+    const catalog={version:1,categories:CATEGORIES.slice(),products:products.map(({imageData,...p})=>p)};
+    const blob=new Blob([JSON.stringify(catalog,null,2)],{type:'application/json'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+    a.download='naomi-catalog-backup.json';a.click();URL.revokeObjectURL(a.href);
+    notify('הגיבוי ירד למכשיר.');
+  });
+  $('importBtn').addEventListener('click',()=>$('importFile').click());
+  $('importFile').addEventListener('change',async e=>{
+    const file=e.target.files&&e.target.files[0];if(!file)return;
+    try{
+      const data=JSON.parse(await file.text());
+      if(!data||!Array.isArray(data.products)||!data.products.length)throw new Error('bad');
+      if(!confirm('לייבא '+data.products.length+' מוצרים מהקובץ? זה יחליף את הרשימה בפאנל, ועדיין צריך שמירה לאתר.'))return;
+      products=data.products;setDirty(true);render();notify('הקובץ יובא. לחצי שמירה לאתר כדי לפרסם.');
+    }catch(err){notify('קובץ הגיבוי לא תקין.');}
+    e.target.value='';
+  });
+  $('resetBtn').addEventListener('click',async()=>{
+    if(dirty&&!confirm('לבטל את השינויים שלא נשמרו ולטעון מחדש מהאתר?'))return;
+    try{await loadCatalog();notify('הקטלוג נטען מחדש מהאתר.');}
+    catch(err){notify(err.message);}
+  });
+
+  if(token()){
+    hideLogin();
+    loadCatalog().catch(err=>{if(!token())return;notify(err.message);});
+  }else{
+    showLogin('');
+  }
+})();
+  </script>
+</body>
+</html>
